@@ -1,0 +1,46 @@
+import 'dart:collection';
+
+/*
+
+Thought process
+
+1. Create a class that extends LinkedListEntry taking in the generic type T of the class name
+2. Declare a variable integer number to store the actual data
+3. Declare a constructor that initializes the variable declared
+4. Define a method to get a text representation of the object i
+
+*/
+
+
+
+
+
+
+void main() {
+  final postiveNumbers = LinkedList<PositiveNums>();
+  postiveNumbers.add(PositiveNums(1));
+  postiveNumbers.add(PositiveNums(2));
+  postiveNumbers.add(PositiveNums(3));
+  postiveNumbers.add(PositiveNums(4));
+  postiveNumbers.add(PositiveNums(5));
+
+  for (var numbers in postiveNumbers) {
+    print(numbers);
+  }
+  print("");
+
+  final reversedList = LinkedList<PositiveNums>();
+  for (var numbers in postiveNumbers) {
+    reversedList.addFirst(PositiveNums(numbers.number));
+  }
+  print("Reversed Linkedlist:");
+  reversedList.forEach(print);
+}
+
+base class PositiveNums extends LinkedListEntry<PositiveNums> {
+  final int number;
+  PositiveNums(this.number);
+
+  @override
+  String toString() => number.toString();
+}

@@ -1,0 +1,44 @@
+import 'dart:collection';
+
+/*
+
+Thought process
+
+1. Create a class that extends an o
+2. 
+
+*/
+
+
+
+
+
+
+void main() {
+  final postiveNumbers = LinkedList<PositiveNums>();
+  postiveNumbers.add(PositiveNums(1));
+  postiveNumbers.add(PositiveNums(2));
+  postiveNumbers.add(PositiveNums(3));
+  postiveNumbers.add(PositiveNums(4));
+  postiveNumbers.add(PositiveNums(5));
+
+  for (var numbers in postiveNumbers) {
+    print(numbers);
+  }
+  print("");
+
+  final reversedList = LinkedList<PositiveNums>();
+  for (var numbers in postiveNumbers) {
+    reversedList.addFirst(PositiveNums(numbers.number));
+  }
+  print("Reversed Linkedlist:");
+  reversedList.forEach(print);
+}
+
+base class PositiveNums extends LinkedListEntry<PositiveNums> {
+  final int number;
+  PositiveNums(this.number);
+
+  @override
+  String toString() => number.toString();
+}

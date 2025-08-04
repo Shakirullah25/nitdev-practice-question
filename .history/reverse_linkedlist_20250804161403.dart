@@ -1,0 +1,14 @@
+import 'dart:collection';
+
+void main() {
+  final taskList = LinkedList<Task>();
+  taskList.add(Task(""))
+}
+
+base class Task extends LinkedListEntry<Task> {
+  final String name;
+  Task(this.name);
+
+  @override
+  String toString() => name;
+}
