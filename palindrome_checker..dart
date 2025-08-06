@@ -1,6 +1,10 @@
 class PalindromeChecker {
   String checkPalindrome() {
-    String word = "Shakirullah";
+    String word = "ADA";
+
+    if (word.trim().isEmpty) {
+      return "Please enter a word";
+    }
 
     var cleaned = word.replaceAll(" ", "").toLowerCase();
 
@@ -11,9 +15,8 @@ class PalindromeChecker {
     if (cleaned == reversed) {
       return "$word is absolutely a palindrome";
     } else {
-      return "I mean $word is not a fucking palindrome";
+      return "I mean 🤷‍♂️ $word is not a fucking palindrome";
     }
-    //return "";
   }
 }
 
