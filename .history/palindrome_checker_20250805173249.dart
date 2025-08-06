@@ -1,0 +1,4 @@
+class PalindromeChecker {
+
+  String isPalindrome ()
+}

@@ -1,0 +1,15 @@
+class PalindromeChecker {
+  String checkPalindrome() {
+    String word = "Hannah";
+
+    var removeSpace = word.split("").reversed.join();
+
+    var convertToLowercase = removeSpace.toLowerCase();
+
+    //var reverseString = convertToLowercase
+
+    if (word == convertToLowercase) {
+      return convertToLowercase;
+    }
+  }
+}

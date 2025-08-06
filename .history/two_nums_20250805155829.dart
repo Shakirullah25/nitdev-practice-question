@@ -1,0 +1,6 @@
+class TwoNums {
+
+  double AddTwoNums (double a, double b) {
+    return a + b
+  }
+}
